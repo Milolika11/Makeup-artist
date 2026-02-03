@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="./imgs/icon.png" type="image/x-icon">
+    <title>Makeup artist — Обучение в бьюти индустрии</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header-bar" aria-label="Шапка сайта">
+      <div class="header-bar__inner container">
+        <a href="/" class="logo">
+          <img
+            src="imgs/logo.png"
+            alt=""
+            class="logo__icon"
+            width="69"
+            height="69"
+          />
+          <span class="logo__text">Makeup artist</span>
+        </a>
+        <div class="header-contacts">
+          <a class="header-contacts__phone" href="tel:88005553310"
+            >+7 (950) 567 89-23</a
+          >
+          <a class="header-contacts__phone" href="#">makeupartist@mail.com</a>
+        </div>
+        <nav class="nav" aria-label="Основная навигация">
+          <a class="nav__link" href="#about">О нас</a>
+          <a class="nav__link" href="#courses">Курсы</a>
+          <a class="nav__link" href="#reviews">Отзывы</a>
+          <a class="nav__link" href="#specialists">Специалисты</a>
+          <a class="nav__link" href="#consult">Контакты</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <h1 class="hero__title">
+              <span class="hero__title-main">ОБУЧЕНИЕ</span>
+              <span class="hero__title-sub">В БЬЮТИ ИНДУСТРИИ</span>
+            </h1>
+            <p class="hero__desc">
+              Этот курс предназначен для тех, кто хочет построить карьеру в
+              быстроразвивающейся и востребованной сфере красоты. В программе
+              уделяется внимание теоретическим знаниям и практическим навыкам,
+              необходимым для работы с клиентами и профессионального роста.
+            </p>
+            <a href="#consult" class="btn btn--primary">Записаться на курс</a>
+          </div>
+          <div class="hero__media" aria-hidden="true">
+            <img src="imgs/promo.jpg" alt="" class="hero__img" />
+          </div>
+        </div>
+      </section>
+
+      <section class="cream-block" aria-label="Направления и о нас">
+        <div class="cream-block__bg"></div>
+        <div class="container">
+          <div class="courses-cards" id="courses-cards-heading">
+            <article class="course-card">
+              <div class="course-card__icon">
+                <img src="imgs/hairdresser.jpg" alt="" />
+              </div>
+              <h3 class="course-card__title">Курсы парикмахеров</h3>
+              <p class="course-card__text">
+                Этот курс предназначен для парикмахеров любого уровня, желающих
+                освоить современные техники стрижек, укладок и окрашивания
+                волос.
+              </p>
+            </article>
+            <article class="course-card">
+              <div class="course-card__icon">
+                <img src="imgs/cosmetologist.jpg" alt="" />
+              </div>
+              <h3 class="course-card__title">Курсы косметологов</h3>
+              <p class="course-card__text">
+                Этот курс предназначен для специалистов, желающих углубить
+                знания в области ухода за кожей и освоить современные
+                косметологические процедуры.
+              </p>
+            </article>
+            <article class="course-card">
+              <div class="course-card__icon">
+                <img src="imgs/makeup-artist.jpg" alt="" />
+              </div>
+              <h3 class="course-card__title">Курсы визажистов</h3>
+              <p class="course-card__text">
+                Этот курс предназначен для начинающих и опытных визажистов,
+                стремящихся овладеть современными техниками макияжа.
+              </p>
+            </article>
+            <article class="course-card">
+              <div class="course-card__icon">
+                <img src="imgs/masseur.jpg" alt="" />
+              </div>
+              <h3 class="course-card__title">Курсы массажистов</h3>
+              <p class="course-card__text">
+                Этот курс предназначен для начинающих и опытных массажистов,
+                желающих повысить профессиональные навыки.
+              </p>
+            </article>
+          </div>
+
+          <div class="about" id="about" aria-labelledby="about-heading">
+            <div class="about__left">
+              <div
+                class="about__circle about__circle--bg"
+                aria-hidden="true"
+              ></div>
+              <div class="about__circle about__circle--white">
+                <span class="about__years"
+                  ><span style="font-size: 48px; color: #ffb5b5">15</span
+                  ><br />лет опыта</span
+                >
+              </div>
+              <figure class="kira-quote">
+                <blockquote class="kira-quote__text">
+                  Визажист, прошедшая наш курс.
+                </blockquote>
+                <figcaption class="kira-quote__author">Кира Летова</figcaption>
+              </figure>
+            </div>
+            <div class="about__content">
+              <h2 class="about__title" id="about-heading">НЕМНОГО О НАС</h2>
+              <p class="about__text">
+                Мы — команда профессионалов, вдохновлённых красотой и
+                стремящихся делиться своими знаниями с теми, кто хочет
+                развиваться в бьюти индустрии. Наш онлайн-проект предлагает
+                актуальные курсы, созданные на основе современных технологий и
+                трендов индустрии красоты.<br />
+                Мы объединяем лучших экспертов, которые проводят увлекательные и
+                практикоориентированные занятия, доступные в любое время и в
+                любом месте. Наша цель — помочь вам освоить востребованные
+                навыки, повысить профессиональный уровень и уверенно строить
+                карьеру в сфере красоты.
+              </p>
+              <ul class="about__features">
+                <li>
+                  <span class="about__feature-icon" aria-hidden="true"
+                    ><img src="imgs/practical-training.jpg" alt=""
+                  /></span>
+                  <div>
+                    <strong>Практическое обучение</strong>
+                    <p>
+                      В онлайн-курсах по бьюти индустрии практическое обучение
+                      направлено на формирование навыков, которые можно сразу
+                      применять в работе.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <span
+                    class="about__feature-icon about__feature-icon--2"
+                    aria-hidden="true"
+                    ><img src="imgs/expert-knowledge.jpg" alt=""
+                  /></span>
+                  <div>
+                    <strong>Экспертное знание</strong>
+                    <p>
+                      Обеспечивает комплексный подход, который способствует
+                      качественному освоению профессии, повышая навыки и
+                      компетенции учащихся в бьюти индустрии.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+              <a href="#more" class="btn btn--primary">Подробнее</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="our-courses"
+        id="courses"
+        aria-labelledby="our-courses-heading"
+      >
+        <div class="container">
+          <div class="our-courses__head">
+            <h2 class="our-courses__title" id="our-courses-heading">
+              НАШИ КУРСЫ
+            </h2>
+            <img
+              src="imgs/stars.svg"
+              alt=""
+              class="our-courses__deco"
+              aria-hidden="true"
+              width="89"
+              height="94"
+            />
+          </div>
+          <div class="tabs" role="tablist">
+            <button
+              type="button"
+              class="tabs__btn tabs__btn--active"
+              role="tab"
+              aria-selected="true"
+            >
+              Базовые компетенции
+            </button>
+            <button
+              type="button"
+              class="tabs__btn"
+              role="tab"
+              aria-selected="false"
+            >
+              Профессиональные курсы
+            </button>
+            <button
+              type="button"
+              class="tabs__btn"
+              role="tab"
+              aria-selected="false"
+            >
+              Курсы повышения
+            </button>
+          </div>
+          <div class="courses-table-wrap">
+            <table class="courses-table" role="table">
+              <thead>
+                <tr>
+                  <th>Название</th>
+                  <th>Длительность</th>
+                  <th>Цена</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Макияж</td>
+                  <td>1–3 недели (60–120 часов)</td>
+                  <td>30 000 руб.</td>
+                </tr>
+                <tr>
+                  <td>Укладки</td>
+                  <td>10 дней (30–40 часов)</td>
+                  <td>15 000 руб.</td>
+                </tr>
+                <tr>
+                  <td>Наращивание ресниц</td>
+                  <td>2 дня (10–15 часов)</td>
+                  <td>8 000 руб.</td>
+                </tr>
+                <tr>
+                  <td>Архитектура бровей</td>
+                  <td>1–2 недели (20–40 часов)</td>
+                  <td>12 000 руб.</td>
+                </tr>
+                <tr>
+                  <td>Курсы по визажу</td>
+                  <td>2–4 недели (40–80 часов)</td>
+                  <td>25 000 руб.</td>
+                </tr>
+                <tr>
+                  <td>Обучение свадебным причёскам</td>
+                  <td>5–7 дней (25–35 часов)</td>
+                  <td>18 000 руб.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="our-courses__action">
+            <a href="#courses" class="btn btn--primary">Все курсы</a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="specialists"
+        id="specialists"
+        aria-labelledby="specialists-heading"
+      >
+        <div class="specialists__bg"></div>
+        <div class="container">
+          <h2 class="specialists__title" id="specialists-heading">
+            НАШИ СПЕЦИАЛИСТЫ
+          </h2>
+          <div class="specialists__grid">
+            <article class="specialist-card">
+              <div class="specialist-card__photo-wrap">
+                <img
+                  src="imgs/marina-ivanova.jpg"
+                  alt=""
+                  class="specialist-card__photo specialist-card__photo--2"
+                  width="142"
+                  height="130"
+                />
+              </div>
+              <h3 class="specialist-card__name">Маргарита Иванова</h3>
+              <p class="specialist-card__desc">
+                Профессиональный визажист с опытом в fashion-индустрии и кино.
+                Эксперт в классических и креативных образах.
+              </p>
+              <div class="specialist-card__footer">
+                <div class="specialist-card__exp">
+                  <strong>10</strong><span>лет опыта</span>
+                </div>
+                <a
+                  href="#"
+                  class="specialist-card__arrow"
+                  aria-label="Подробнее о Маргарите Ивановой"
+                  >&gt;</a
+                >
+              </div>
+            </article>
+            <article class="specialist-card">
+              <div class="specialist-card__photo-wrap">
+                <img
+                  src="imgs/anna-petrova.jpg"
+                  alt=""
+                  class="specialist-card__photo specialist-card__photo--1"
+                  width="142"
+                  height="130"
+                />
+              </div>
+              <h3 class="specialist-card__name">Анна Петрова</h3>
+              <p class="specialist-card__desc">
+                Специалист по коррекции и ламинированию бровей. Участник
+                российских и международных чемпионатов по бьюти-индустрии.
+              </p>
+              <div class="specialist-card__footer">
+                <div class="specialist-card__exp">
+                  <strong>12</strong><span>лет опыта</span>
+                </div>
+                <a
+                  href="#"
+                  class="specialist-card__arrow"
+                  aria-label="Подробнее об Анне Петровой"
+                  >&gt;</a
+                >
+              </div>
+            </article>
+            <article class="specialist-card">
+              <div class="specialist-card__photo-wrap">
+                <img
+                  src="imgs/ekaterina-sokolova.jpg"
+                  alt=""
+                  class="specialist-card__photo specialist-card__photo--3"
+                  width="142"
+                  height="130"
+                />
+              </div>
+              <h3 class="specialist-card__name">Наталья Смирнова</h3>
+              <p class="specialist-card__desc">
+                Мастер маникюра и педикюра. Специализируется на аппаратном
+                маникюре и дизайне ногтей.
+              </p>
+              <div class="specialist-card__footer">
+                <div class="specialist-card__exp">
+                  <strong>8</strong><span>лет опыта</span>
+                </div>
+                <a
+                  href="#"
+                  class="specialist-card__arrow"
+                  aria-label="Подробнее о Наталье Смирновой"
+                  >&gt;</a
+                >
+              </div>
+            </article>
+          </div>
+          <div class="specialists__pagination" aria-hidden="true">
+            <span class="specialists__dot"></span>
+            <span class="specialists__dot specialists__dot--active"></span>
+            <span class="specialists__dot"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews" id="reviews" aria-labelledby="reviews-heading">
+        <div class="container">
+          <div class="reviews__head">
+            <h2 class="reviews__title" id="reviews-heading">ОТЗЫВЫ</h2>
+            <div class="reviews__nav" aria-label="Навигация по отзывам">
+              <button
+                type="button"
+                class="reviews__arr reviews__arr--prev"
+                aria-label="Предыдущий отзыв"
+              >
+                &lt;
+              </button>
+              <button
+                type="button"
+                class="reviews__arr reviews__arr--next"
+                aria-label="Следующий отзыв"
+              >
+                &gt;
+              </button>
+            </div>
+          </div>
+          <div class="reviews__grid">
+            <blockquote class="review-card">
+              <span class="review-card__quotes" aria-hidden="true">„</span>
+              <p class="review-card__text">
+                <strong>Ирина П.</strong> «Курс превзошёл ожидания! Много
+                полезной информации, структурированный материал и реальные кейсы
+                из индустрии. Особенно ценно, что преподаватели — профессионалы
+                с большим опытом, которые действительно заинтересованы в успехе
+                студентов.»
+              </p>
+            </blockquote>
+            <blockquote class="review-card">
+              <span class="review-card__quotes" aria-hidden="true">„</span>
+              <p class="review-card__text">
+                <strong>Мадина Ж.</strong> «Очень довольна обучением на курсе
+                парикмахерского искусства. Качественные видеоуроки, разбор
+                ошибок, поддержка преподавателей — все это помогло мне быстро
+                освоить новые техники и повысить профессионализм.»
+              </p>
+            </blockquote>
+            <blockquote class="review-card">
+              <span class="review-card__quotes" aria-hidden="true">„</span>
+              <p class="review-card__text">
+                <strong>Раиса К.</strong> «Спасибо за отличный курс по
+                ламинированию бровей! Теория изложена доступно, много примеров
+                из практики. Онлайн формат не ограничивает — можно заниматься в
+                удобное время. Результат — новые клиенты и повышение дохода.»
+              </p>
+            </blockquote>
+            <blockquote class="review-card">
+              <span class="review-card__quotes" aria-hidden="true">„</span>
+              <p class="review-card__text">
+                <strong>Кира П.</strong> «Курсы помогли мне систематизировать
+                знания и освоить новые техники макияжа. Очень удобно учиться
+                онлайн — доступ к урокам 24/7, подробные видео и домашние
+                задания. Преподаватели всегда на связи и дают ценные советы.»
+              </p>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="contact-form-wrap"
+        id="consult"
+        aria-labelledby="contact-heading"
+      >
+        <div class="container contact-form-wrap__inner">
+          <div
+            class="contact-form__radios"
+            role="group"
+            aria-label="Тип обращения"
+          >
+            <label class="contact-form__radio contact-form__radio--active">
+              <input
+                type="radio"
+                name="contact-type"
+                value="question"
+                checked
+                class="contact-form__radio-input"
+              />
+              <span
+                class="contact-form__tab-icon contact-form__tab-icon--filled"
+                aria-hidden="true"
+              ></span>
+              <span>Задать вопрос</span>
+            </label>
+            <label class="contact-form__radio">
+              <input
+                type="radio"
+                name="contact-type"
+                value="offer"
+                class="contact-form__radio-input"
+              />
+              <span class="contact-form__tab-icon" aria-hidden="true"></span>
+              <span>Получить ценное предложение</span>
+            </label>
+          </div>
+          <form
+            class="contact-form"
+            id="contact-form"
+            aria-labelledby="contact-heading"
+          >
+            <h2 class="contact-form__heading" id="contact-heading">
+              Форма обратной связи
+            </h2>
+            <label class="contact-form__field">
+              <span class="contact-form__label">Имя</span>
+              <input
+                type="text"
+                class="contact-form__input"
+                placeholder="Ваше имя"
+                name="name"
+                required
+                autocomplete="name"
+              />
+            </label>
+            <label class="contact-form__field">
+              <span class="contact-form__label">Email*</span>
+              <input
+                type="email"
+                class="contact-form__input"
+                placeholder="Ваша почта"
+                name="email"
+                required
+                autocomplete="email"
+              />
+            </label>
+            <label class="contact-form__field">
+              <span class="contact-form__label">Сообщение*</span>
+              <textarea
+                class="contact-form__input contact-form__textarea"
+                placeholder="Текст сообщения"
+                name="message"
+                rows="4"
+                required
+              ></textarea>
+            </label>
+            <button type="submit" class="btn btn--primary">Отправить</button>
+          </form>
+          <div class="contact-form__illus" aria-hidden="true">
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
